@@ -2,7 +2,7 @@
 
 A [LeviLamina](https://github.com/LiteLDev/LeviLamina) client mod that brings Java Edition's **F3 + F4 game mode switcher** to Minecraft Bedrock on Windows, with the same look and controls.
 
-Built for **LeviLamina 26.60.10**, which targets the **Minecraft 1.26.60.x** Windows client.
+Built for **LeviLamina 26.60.13**, which targets the **Minecraft 1.26.60.x** Windows client.
 
 ## How to use
 
@@ -22,7 +22,7 @@ Don't install it together with another mod that also uses F3 + F4 (for example B
 
 ## Install
 
-With LeviLauncher, find **GameModeSwitcher** in the mod list and install it into an instance with LeviLamina 26.60.10 or later (26.60.x).
+With LeviLauncher, find **GameModeSwitcher** in the mod list and install it into an instance with LeviLamina 26.60.13 or later (26.60.x).
 
 With lip:
 

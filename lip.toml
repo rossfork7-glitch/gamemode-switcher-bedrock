@@ -1,6 +1,6 @@
 format = 4
 id = "github.com/rossfork7-glitch/gamemode-switcher-bedrock"
-version = "1.0.0"
+version = "1.0.1"
 
 [info]
 name = "GameModeSwitcher"
@@ -15,8 +15,8 @@ side = "client"
 platform = "win-x64"
 
 [variants."".deps]
-# Built and tested against LeviLamina 26.60.10 (Minecraft 1.26.60.05).
-"github.com/LiteLDev/LeviLamina" = ">=26.60.10 <26.61.0"
+# Built and tested against LeviLamina 26.60.13 (Minecraft 1.26.60.05).
+"github.com/LiteLDev/LeviLamina" = ">=26.60.13 <26.61.0"
 
 [[variants."".assets]]
 type = "zip"
